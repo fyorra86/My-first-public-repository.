@@ -115,3 +115,6 @@
 - Improving repository transparency.
 - Reviewing test coverage strategies.
 - Studying network latency impacts.
+
+## December
+- Reviewing smart contract automation.
